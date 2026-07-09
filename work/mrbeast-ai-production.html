@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>if ('scrollRestoration' in history) history.scrollRestoration = "manual";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Creative Production | Daniel Legaspi</title>
+    <meta name="description" content="Building a complete AI-generated creative library—product photography, lifestyle imagery, and video ads—for MrBeast Store before physical inventory existed." />
+    <meta name="theme-color" content="#0D0B09" />
+    <style>
+      html,body{margin:0;background:#0d0b09}
+      .loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#0d0b09}
+      .loader__mark{font-family:system-ui,sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-0.01em;color:#f2efe6}
+      .loader__bar{width:160px;height:2px;background:rgba(242,239,230,0.14);border-radius:999px;overflow:hidden}
+      .loader__fill{display:block;height:100%;width:40%;background:#ff4b33;border-radius:inherit}
+    </style>
+  </head>
+  <body>
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+      <span class="loader__mark">DL</span>
+      <span class="loader__bar"><span class="loader__fill"></span></span>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__mark" href="/">DL</a>
+      <a class="nav__cta" href="mailto:danielflegaspi@gmail.com">Get in touch</a>
+    </header>
+
+    <main class="cs-main">
+      <section class="cs-hero">
+        <p class="cs-tags">Creative Direction / AI Production / MrBeast Store</p>
+        <h1 class="cs-title"><span class="cs-title__line">AI Creative</span><span class="cs-title__line">Production</span></h1>
+        <p class="cs-lede">The MrBeast Store team was preparing to launch a new apparel collection on a fixed timeline, with no physical samples, no product photography, no lifestyle imagery, and no video assets to build a campaign from.</p>
+      </section>
+
+      <div class="cs-media-row">
+        <div class="cs-media">
+          <iframe src="https://player.vimeo.com/video/1208209991" title="MrBeast.store - Thumb Swipe Ad" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="cs-media">
+          <iframe src="https://player.vimeo.com/video/1207854595" title="MrBeast.store - Stealth 3D Rotator" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Challenge</span>
+        <div class="cs-section__body">
+          <p>No physical product samples. No product photography. No lifestyle imagery. No video assets. Without traditional production assets, the launch campaign risked falling behind schedule.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Solution</span>
+        <div class="cs-section__body">
+          <p>I developed an AI-powered creative production workflow that transformed apparel design files into a complete library of marketing assets ready for paid social campaigns.</p>
+          <p>Using the apparel artwork and collection designs as source material, I leveraged AI tools to generate a full production library, then art-directed and refined every asset with direct-response principles so it was optimized for performance, not just aesthetics.</p>
+          <ol class="cs-pipeline">
+            <li><span class="step-name">Product photography</span></li>
+            <li><span class="step-name">On-model apparel imagery</span></li>
+            <li><span class="step-name">Lifestyle scenes</span></li>
+            <li><span class="step-name">Marketing visuals</span></li>
+            <li><span class="step-name">3D-style product renders</span></li>
+            <li><span class="step-name">Video assets for paid social</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Output</span>
+        <div class="cs-section__body">
+          <p>The generated assets became the foundation for a launch-ready creative library: static ads, carousel ads, product showcases, lifestyle creatives, and short-form video ads, spanning every format the paid social campaign needed.</p>
+        </div>
+      </section>
+
+      <section class="cs-stats" aria-label="Impact">
+        <ul class="cs-outcomes">
+          <li><span>Enabled</span> campaign production before physical inventory existed</li>
+          <li><span>Eliminated</span> the need for an initial product photoshoot</li>
+          <li><span>Accelerated</span> the entire creative development timeline</li>
+        </ul>
+      </section>
+
+      <section class="cs-takeaway">
+        <p>AI is most valuable when it <em>removes production constraints</em>. Combining creative strategy, art direction, and AI-powered asset generation built a complete campaign ecosystem from design files alone.</p>
+      </section>
+
+      <nav class="cs-next" aria-label="Next case study">
+        <span class="cs-next__label">Next case study</span>
+        <a class="cs-next__link" href="/work/creative-production.html">Creative Production</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__copyright">© 2026 Daniel Legaspi. All rights reserved. Built in Los Angeles.</p>
+    </footer>
+
+    <script type="module" src="/src/case.js"></script>
+  </body>
+</html>

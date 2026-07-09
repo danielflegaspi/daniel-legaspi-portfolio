@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>if ('scrollRestoration' in history) history.scrollRestoration = "manual";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Creative Production | Daniel Legaspi</title>
+    <meta name="description" content="A decade of bringing ideas to life: brand campaigns, performance marketing, content production, motion design, and creative direction across agency, in-house, and freelance work." />
+    <meta name="theme-color" content="#0D0B09" />
+    <style>
+      html,body{margin:0;background:#0d0b09}
+      .loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#0d0b09}
+      .loader__mark{font-family:system-ui,sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-0.01em;color:#f2efe6}
+      .loader__bar{width:160px;height:2px;background:rgba(242,239,230,0.14);border-radius:999px;overflow:hidden}
+      .loader__fill{display:block;height:100%;width:40%;background:#ff4b33;border-radius:inherit}
+    </style>
+  </head>
+  <body>
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+      <span class="loader__mark">DL</span>
+      <span class="loader__bar"><span class="loader__fill"></span></span>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__mark" href="/">DL</a>
+      <a class="nav__cta" href="mailto:danielflegaspi@gmail.com">Get in touch</a>
+    </header>
+
+    <main class="cs-main">
+      <section class="cs-hero">
+        <p class="cs-tags">Creative Direction / Motion / Multi-Client Reel</p>
+        <h1 class="cs-title"><span class="cs-title__line">Creative</span><span class="cs-title__line">Production</span></h1>
+        <p class="cs-lede">A decade of bringing ideas to life.</p>
+      </section>
+
+      <div class="cs-media">
+        <iframe src="https://player.vimeo.com/video/299095161" title="DL Creative Production Showreel" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Reel</span>
+        <div class="cs-section__body">
+          <p>A selection of work spanning brand campaigns, performance marketing, content production, motion design, and creative direction across agency, in-house, and freelance engagements.</p>
+          <p>This body of work reflects the production expertise that informs my strategic thinking, from concept development and storytelling to execution and optimization.</p>
+        </div>
+      </section>
+
+      <section class="cs-takeaway">
+        <p>Strategy is only as strong as <em>the production behind it</em>. This is the range that makes it possible.</p>
+      </section>
+
+      <nav class="cs-next" aria-label="Next case study">
+        <span class="cs-next__label">Next case study</span>
+        <a class="cs-next__link" href="/work/mrbeast-store.html">MrBeast Store</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__copyright">© 2026 Daniel Legaspi. All rights reserved. Built in Los Angeles.</p>
+    </footer>
+
+    <script type="module" src="/src/case.js"></script>
+  </body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>if ('scrollRestoration' in history) history.scrollRestoration = "manual";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Renegades | Daniel Legaspi</title>
+    <meta name="description" content="Building a top-performing creative framework for a brand-new kids' mindfulness brand, shot entirely on iPhone." />
+    <meta name="theme-color" content="#0D0B09" />
+    <style>
+      html,body{margin:0;background:#0d0b09}
+      .loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#0d0b09}
+      .loader__mark{font-family:system-ui,sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-0.01em;color:#f2efe6}
+      .loader__bar{width:160px;height:2px;background:rgba(242,239,230,0.14);border-radius:999px;overflow:hidden}
+      .loader__fill{display:block;height:100%;width:40%;background:#ff4b33;border-radius:inherit}
+    </style>
+  </head>
+  <body>
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+      <span class="loader__mark">DL</span>
+      <span class="loader__bar"><span class="loader__fill"></span></span>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__mark" href="/">DL</a>
+      <a class="nav__cta" href="mailto:danielflegaspi@gmail.com">Get in touch</a>
+    </header>
+
+    <main class="cs-main">
+      <section class="cs-hero">
+        <p class="cs-tags">Creative Lead / Brand-from-scratch / iPhone-shot UGC</p>
+        <h1 class="cs-title"><span class="cs-title__line">Little</span><span class="cs-title__line">Renegades</span></h1>
+        <p class="cs-lede">A newly launched mindfulness flash card brand for kids, with no brand guide, no style guide, no ad creative, and no asset library. Just a product and a basic website.</p>
+      </section>
+
+      <div class="cs-media">
+        <iframe src="https://player.vimeo.com/video/1207871085" title="Little Renegades - Classic story" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Insight</span>
+        <div class="cs-section__body">
+          <p>Rather than wait on a brand system that didn't exist yet, I treated the website as the source of truth, reverse-engineering color, type, tone, and emotional feel directly from it to build a working creative framework in days, not months.</p>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <span class="cs-section__label">The Strategy</span>
+        <div class="cs-section__body">
+          <p>Skipped the polished commercial. Shot top-down, one card at a time, natural hand interactions, entirely on iPhone. Built to feel like something a real parent would organically share, not an ad.</p>
+        </div>
+      </section>
+
+      <section class="cs-stats" aria-label="Results">
+        <div class="stats__grid">
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="1" data-prefix="#">0</span></span>
+            <span class="stat__label">Top-performing account creative</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="1">0</span></span>
+            <span class="stat__label">Reusable visual framework created</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="0">0</span></span>
+            <span class="stat__label">Existing brand assets used</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-takeaway">
+        <p>Strong performance creative doesn't need a production budget. It needs <em>the essence of the brand</em>, simplified, and shot native to the platform.</p>
+      </section>
+
+      <nav class="cs-next" aria-label="Next case study">
+        <span class="cs-next__label">Next case study</span>
+        <a class="cs-next__link" href="/work/creative-testing-framework.html">Creative Testing Framework</a>
+      </nav>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__copyright">© 2026 Daniel Legaspi. All rights reserved. Built in Los Angeles.</p>
+    </footer>
+
+    <script type="module" src="/src/case.js"></script>
+  </body>
+</html>

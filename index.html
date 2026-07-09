@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>if ('scrollRestoration' in history) history.scrollRestoration = "manual";</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daniel Legaspi - Performance Creative Director</title>
+    <meta name="description" content="Daniel Legaspi builds performance-driven creative systems that turn audience insights into scalable growth." />
+    <meta name="theme-color" content="#0D0B09" />
+    <style>
+      html,body{margin:0;background:#0d0b09}
+      .loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;background:#0d0b09}
+      .loader__mark{font-family:system-ui,sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-0.01em;color:#f2efe6}
+      .loader__bar{width:160px;height:2px;background:rgba(242,239,230,0.14);border-radius:999px;overflow:hidden}
+      .loader__fill{display:block;height:100%;width:40%;background:#ff4b33;border-radius:inherit}
+    </style>
+  </head>
+  <body>
+    <div class="loader" id="loader" role="status" aria-label="Loading">
+      <span class="loader__mark">DL</span>
+      <span class="loader__bar"><span class="loader__fill"></span></span>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="nav__mark" href="#top" aria-label="Daniel Legaspi, back to top">DL</a>
+      <a class="nav__cta" href="mailto:danielflegaspi@gmail.com">Get in touch</a>
+    </header>
+
+    <main id="top">
+      <!-- HERO: pinned orbit scrub -->
+      <section class="hero" id="hero">
+        <div class="hero__stage">
+          <canvas class="hero__canvas" aria-hidden="true"></canvas>
+          <div class="hero__veil" aria-hidden="true"></div>
+          <div class="hero__content">
+            <h1 class="hero__title" aria-label="Daniel Legaspi">
+              <span class="hero__line" data-split>DANIEL</span>
+              <span class="hero__line hero__line--accent" data-split>LEGASPI</span>
+            </h1>
+            <p class="hero__sub">I build performance-driven creative systems that turn audience insights into scalable growth.</p>
+            <a class="btn btn--primary hero__cta" href="#work">View my work</a>
+          </div>
+          <p class="hero__eyebrow">Performance Creative Director / Los Angeles</p>
+          <div class="hero__scrollhint" aria-hidden="true">
+            <span class="hero__scrollhint-label">Scroll</span>
+            <span class="hero__scrollhint-track"><span class="hero__scrollhint-fill"></span></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS: count-up strip -->
+      <section class="stats" id="stats" aria-label="Career impact statistics">
+        <div class="stats__grid">
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="212" data-prefix="+" data-suffix="%">0</span></span>
+            <span class="stat__label">Hook rate lift</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="5" data-suffix="x">0</span></span>
+            <span class="stat__label">Avg. view duration</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="90" data-suffix="%">0</span></span>
+            <span class="stat__label">Retention past 0:07</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value"><span class="stat__num" data-count="6" data-suffix="x">0</span></span>
+            <span class="stat__label">Peak ROAS</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE: brands worked with -->
+      <section class="marquee" aria-label="Brands Daniel has worked with">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/mrbeaststore-logo.png');mask-image:url('/logos/mrbeaststore-logo.png')"></span><img src="/logos/mrbeaststore-logo.png" alt="MrBeast Store" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/copperfit-logo.png');mask-image:url('/logos/copperfit-logo.png')"></span><img src="/logos/copperfit-logo.png" alt="CopperFit" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/puravida-logo.png');mask-image:url('/logos/puravida-logo.png')"></span><img src="/logos/puravida-logo.png" alt="Pura Vida" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/trueclassic-logo.png');mask-image:url('/logos/trueclassic-logo.png')"></span><img src="/logos/trueclassic-logo.png" alt="True Classic" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/honest-logo.png');mask-image:url('/logos/honest-logo.png')"></span><img src="/logos/honest-logo.png" alt="Honest" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/jaanuu-logo.png');mask-image:url('/logos/jaanuu-logo.png')"></span><img src="/logos/jaanuu-logo.png" alt="Jaanuu" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Tastemade-logo.png');mask-image:url('/logos/Tastemade-logo.png')"></span><img src="/logos/Tastemade-logo.png" alt="Tastemade" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/TruNiagen-logo.png');mask-image:url('/logos/TruNiagen-logo.png')"></span><img src="/logos/TruNiagen-logo.png" alt="TruNiagen" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/VEF-logo.png');mask-image:url('/logos/VEF-logo.png')"></span><img src="/logos/VEF-logo.png" alt="Venus ET Fleur" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/sugarfina-logo.png');mask-image:url('/logos/sugarfina-logo.png')"></span><img src="/logos/sugarfina-logo.png" alt="Sugarfina" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Westmore-logo.png');mask-image:url('/logos/Westmore-logo.png')"></span><img src="/logos/Westmore-logo.png" alt="Westmore" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/RaelBeauty-logo.png');mask-image:url('/logos/RaelBeauty-logo.png')"></span><img src="/logos/RaelBeauty-logo.png" alt="Rael" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Pair-of_Thieves-logo.png');mask-image:url('/logos/Pair-of_Thieves-logo.png')"></span><img src="/logos/Pair-of_Thieves-logo.png" alt="Pair of Thieves" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Imperfect_logo.png');mask-image:url('/logos/Imperfect_logo.png')"></span><img src="/logos/Imperfect_logo.png" alt="Imperfect Foods" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Wand_logo.png');mask-image:url('/logos/Wand_logo.png')"></span><img src="/logos/Wand_logo.png" alt="Wand" loading="lazy" /></span>
+          </div>
+          <div class="marquee__group" aria-hidden="true">
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/mrbeaststore-logo.png');mask-image:url('/logos/mrbeaststore-logo.png')"></span><img src="/logos/mrbeaststore-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/copperfit-logo.png');mask-image:url('/logos/copperfit-logo.png')"></span><img src="/logos/copperfit-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/puravida-logo.png');mask-image:url('/logos/puravida-logo.png')"></span><img src="/logos/puravida-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/trueclassic-logo.png');mask-image:url('/logos/trueclassic-logo.png')"></span><img src="/logos/trueclassic-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/honest-logo.png');mask-image:url('/logos/honest-logo.png')"></span><img src="/logos/honest-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/jaanuu-logo.png');mask-image:url('/logos/jaanuu-logo.png')"></span><img src="/logos/jaanuu-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Tastemade-logo.png');mask-image:url('/logos/Tastemade-logo.png')"></span><img src="/logos/Tastemade-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/TruNiagen-logo.png');mask-image:url('/logos/TruNiagen-logo.png')"></span><img src="/logos/TruNiagen-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/VEF-logo.png');mask-image:url('/logos/VEF-logo.png')"></span><img src="/logos/VEF-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/sugarfina-logo.png');mask-image:url('/logos/sugarfina-logo.png')"></span><img src="/logos/sugarfina-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Westmore-logo.png');mask-image:url('/logos/Westmore-logo.png')"></span><img src="/logos/Westmore-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/RaelBeauty-logo.png');mask-image:url('/logos/RaelBeauty-logo.png')"></span><img src="/logos/RaelBeauty-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Pair-of_Thieves-logo.png');mask-image:url('/logos/Pair-of_Thieves-logo.png')"></span><img src="/logos/Pair-of_Thieves-logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Imperfect_logo.png');mask-image:url('/logos/Imperfect_logo.png')"></span><img src="/logos/Imperfect_logo.png" alt="" loading="lazy" /></span>
+            <span class="marquee__logo"><span class="marquee__mark" style="-webkit-mask-image:url('/logos/Wand_logo.png');mask-image:url('/logos/Wand_logo.png')"></span><img src="/logos/Wand_logo.png" alt="" loading="lazy" /></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PILLARS: pinned over clip 2 -->
+      <section class="pillars" id="pillars">
+        <div class="pillars__stage">
+          <canvas class="pillars__canvas" aria-hidden="true"></canvas>
+          <div class="pillars__veil" aria-hidden="true"></div>
+          <h2 class="pillars__eyebrow">Capabilities</h2>
+          <ol class="pillars__list">
+            <li class="pillar">
+              <h3 class="pillar__name">Performance Creative Strategy</h3>
+              <p class="pillar__body">Audience and account diagnostics that uncover who is actually buying, then angles built to reach them.</p>
+            </li>
+            <li class="pillar">
+              <h3 class="pillar__name">Creative Production &amp; Performance Optimization</h3>
+              <p class="pillar__body">Native, platform-first production tuned against hook rate, retention, and ROAS. Not opinions.</p>
+            </li>
+            <li class="pillar">
+              <h3 class="pillar__name">AI-Powered Creative Systems</h3>
+              <p class="pillar__body">Generation, iteration, and automation pipelines that turn one insight into a testing roadmap.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- WORK: case studies over clip 3 -->
+      <section class="work" id="work">
+        <div class="work__stage">
+          <canvas class="work__canvas" aria-hidden="true"></canvas>
+          <div class="work__veil" aria-hidden="true"></div>
+          <div class="work__inner">
+            <h2 class="work__heading"><span class="work__reveal">Proof of work</span></h2>
+            <div class="work__cards">
+              <a class="card" href="/work/mrbeast-store.html">
+                <span class="card__client">Performance Creative Strategy</span>
+                <p class="card__pitch">Repositioned the buyer from fan to parent and turned a plateaued account into a 6x ROAS engine.</p>
+                <span class="card__meta">MrBeast.store / Meta &amp; TikTok Ads<svg class="card__arrow" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+              </a>
+              <a class="card" href="/work/little-renegades.html">
+                <span class="card__client">Creative Development</span>
+                <p class="card__pitch">Built a brand-new creative framework from nothing but a website, shot entirely on iPhone.</p>
+                <span class="card__meta">Little Renegades / Creative Direction<svg class="card__arrow" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+              </a>
+              <a class="card" href="/work/creative-testing-framework.html">
+                <span class="card__client">Creative Testing Framework</span>
+                <p class="card__pitch">A repeatable insight-to-concept pipeline that turns creative testing from guesswork into growth.</p>
+                <span class="card__meta">CopperFit / Systems &amp; Process<svg class="card__arrow" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+              </a>
+              <a class="card" href="/work/mrbeast-ai-production.html">
+                <span class="card__client">AI Creative Production</span>
+                <p class="card__pitch">Built generative AI workflows that produced launch-ready marketing assets, accelerated timelines, and scaled creative output.</p>
+                <span class="card__meta">Generative AI / MrBeast.store<svg class="card__arrow" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+              </a>
+              <a class="card card--wide" href="/work/creative-production.html">
+                <span class="card__client">Creative Production</span>
+                <p class="card__pitch">A decade of brand campaigns, performance marketing, content production, and motion design across agency, in-house, and freelance work.</p>
+                <span class="card__meta">Creative Direction / Multi-Client Reel<svg class="card__arrow" aria-hidden="true" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT: static bio beat before the ask -->
+      <section class="about" id="about">
+        <p class="about__eyebrow">About Me</p>
+        <div class="about__grid">
+          <div class="about__body">
+            <p>I'm Daniel Legaspi, a Los Angeles-based performance creative director and founder of Creative Omelette, a boutique creative agency built for small and mid-size DTC ecommerce brands scaling on Meta and TikTok.</p>
+            <p>My work sits at the intersection of creative strategy, direct-response advertising, and AI-driven production. I read an ad account the way most people read a P&amp;L: hook rate, CTR, CVR, retention curve. Then I use that to find the one insight that changes the whole approach.</p>
+            <p>Outside client work, I build products of my own: an AI-illustrated, personalized children's storybook app, internal automation agents for creative strategy, and whatever else is worth prototyping next.</p>
+            <div class="about__actions">
+              <a class="btn btn--ghost" href="/resume.html">View résumé</a>
+              <a class="btn btn--ghost" href="https://www.creativeomelette.com/" target="_blank" rel="noopener">Visit Creative Omelette</a>
+            </div>
+          </div>
+          <div class="about__portrait">
+            <img class="about__portrait-img" src="/about-portrait.jpg" alt="Daniel Legaspi" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <!-- FINALE -->
+      <section class="finale" id="contact">
+        <p class="finale__copy" data-split-words>Whether you're scaling a brand, building a creative team, or exploring AI-powered workflows, I'd love to connect.</p>
+        <div class="finale__actions">
+          <a class="btn btn--primary" href="mailto:danielflegaspi@gmail.com">Get in touch</a>
+          <a class="btn btn--ghost" href="https://www.linkedin.com/in/daniel-legaspi-558b90132/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer__copyright">© 2026 Daniel Legaspi. All rights reserved. Built in Los Angeles.</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

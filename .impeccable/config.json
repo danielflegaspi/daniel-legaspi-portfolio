@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "numbered-section-markers",
+        "value": "sequence: 01, 02, 03, 07",
+        "reason": "User explicitly requested 01/02/03 numbered pillar reveals; pillars are a real ordered sequence",
+        "createdAt": "2026-07-07T22:32:34.107Z"
+      },
+      {
+        "rule": "numbered-section-markers",
+        "value": "sequence: 01, 02, 03",
+        "reason": "User explicitly requested 01/02/03 numbered pillar reveals; pillars are a real ordered sequence",
+        "createdAt": "2026-07-08T03:33:48.169Z"
+      }
+    ]
+  }
+}

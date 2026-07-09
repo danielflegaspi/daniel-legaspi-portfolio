@@ -9,6 +9,13 @@ import Lenis from "lenis";
 gsap.registerPlugin(ScrollTrigger);
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+// The Work section stacks all 5 case-study cards at once (unlike the
+// hero/pillars scenes, which only ever show one thing at a time), and
+// on a phone-width viewport that stack is reliably taller than 100svh.
+// A pinned, overflow:hidden stage can't grow to fit it, so it clips
+// cards instead of revealing them. Below 700px it gets the same
+// un-pinned, naturally-scrolling layout as prefers-reduced-motion.
+const isMobile = window.matchMedia("(max-width: 700px)").matches;
 
 /* ------------------------------------------------------------------
    LOADER: simple preloader, hidden once fonts and the hero's first
@@ -35,11 +42,14 @@ if (!reduceMotion) {
   window.lenis = lenis;
 
   // in-page anchors must go through Lenis or it lerps right back.
-  // .hero__cta is excluded: #work is a pinned scroll-scrubbed scene,
-  // and its own top is the start of that scrub, before the cards have
-  // revealed. It gets a computed landing target once the work timeline
-  // exists (see WORK section below) instead of jumping to the bare top.
-  document.querySelectorAll('a[href^="#"]:not(.hero__cta)').forEach((a) => {
+  // .hero__cta is excluded on desktop: #work is a pinned scroll-scrubbed
+  // scene there, and its own top is the start of that scrub, before the
+  // cards have revealed. It gets a computed landing target once the work
+  // timeline exists (see WORK section below) instead of jumping to the
+  // bare top. On mobile the section isn't pinned at all (see isMobile
+  // above), so the plain jump-to-top is already correct.
+  const anchorSelector = isMobile ? 'a[href^="#"]' : 'a[href^="#"]:not(.hero__cta)';
+  document.querySelectorAll(anchorSelector).forEach((a) => {
     a.addEventListener("click", (e) => {
       e.preventDefault();
       lenis.scrollTo(a.getAttribute("href"), { offset: 0 });
@@ -440,9 +450,12 @@ if (!reduceMotion && pillars.length) {
 
 /* ------------------------------------------------------------------
    WORK: pinned over the scrubbed closer walk; the heading tracks in
-   first, then the three case cards land one after another
+   first, then the case cards land one after another. Desktop/tablet
+   only (see isMobile above) - on mobile the 5-card stack is taller
+   than one screen, so it gets a plain, un-pinned, naturally-scrolling
+   layout instead (same CSS path as prefers-reduced-motion).
 ------------------------------------------------------------------- */
-if (!reduceMotion) {
+if (!reduceMotion && !isMobile) {
   const workTl = gsap.timeline({
     scrollTrigger: {
       trigger: ".work",
@@ -472,11 +485,6 @@ if (!reduceMotion) {
   // hold with everything landed while the walk finishes
   workTl.to({}, { duration: 0.5 });
 
-  const workReveal = document.querySelector(".work__reveal");
-  if (workReveal) {
-    initOutlineTrace(document.querySelector(".work__heading"), [workReveal]);
-  }
-
   // "View my work" jumps past the scrub-in, landing just after the
   // last card has fully revealed (a beat into the hold), not at the
   // section's bare top where nothing is visible yet.
@@ -490,6 +498,11 @@ if (!reduceMotion) {
       window.lenis.scrollTo(target, { offset: 0 });
     });
   }
+}
+
+const workReveal = document.querySelector(".work__reveal");
+if (workReveal) {
+  initOutlineTrace(document.querySelector(".work__heading"), [workReveal]);
 }
 
 /* ------------------------------------------------------------------

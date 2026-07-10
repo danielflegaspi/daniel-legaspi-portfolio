@@ -171,8 +171,11 @@ document.querySelectorAll(".stat__num").forEach((el) => {
   const target = Number(el.dataset.count);
   const prefix = el.dataset.prefix || "";
   const suffix = el.dataset.suffix || "";
+  // preserve whatever decimal precision the markup declares (5.5 stays
+  // 5.5 through the count-up instead of rounding to 6 at the end)
+  const decimals = (el.dataset.count.split(".")[1] || "").length;
   const obj = { v: 0 };
-  const print = () => (el.textContent = `${prefix}${Math.round(obj.v)}${suffix}`);
+  const print = () => (el.textContent = `${prefix}${obj.v.toFixed(decimals)}${suffix}`);
 
   if (reduceMotion) {
     obj.v = target;

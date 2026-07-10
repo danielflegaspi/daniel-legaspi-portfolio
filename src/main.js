@@ -337,18 +337,6 @@ if (!reduceMotion) {
     1.1
   );
 
-  // ease the whole block back as the orbit finishes
-  gsap.to(".hero__content", {
-    opacity: 0.25,
-    ease: "none",
-    scrollTrigger: {
-      trigger: ".hero",
-      start: "82% bottom",
-      end: "bottom bottom",
-      scrub: true,
-    },
-  });
-
   initOutlineTrace(document.querySelector(".hero__title"), lines);
 }
 
@@ -417,8 +405,10 @@ if (!reduceMotion && pillars.length) {
     },
   });
   // title-card cycle: each pillar fades in, holds center stage alone,
-  // then fades out before the next one enters
+  // then fades out before the next one enters - except the last,
+  // which stays put instead of exiting since nothing follows it
   pillars.forEach((p, i) => {
+    const isLast = i === pillars.length - 1;
     tl.fromTo(
       p,
       { opacity: 0, y: 56 },
@@ -432,20 +422,22 @@ if (!reduceMotion && pillars.length) {
       },
       i === 0 ? 0.25 : "+=0.2"
     );
-    tl.to(
-      p,
-      {
-        opacity: 0,
-        y: -56,
-        duration: 1,
-        ease: "none",
-        onComplete: () => p.classList.remove("is-active"),
-        onReverseComplete: () => p.classList.add("is-active"),
-      },
-      "+=1.3"
-    );
+    if (!isLast) {
+      tl.to(
+        p,
+        {
+          opacity: 0,
+          y: -56,
+          duration: 1,
+          ease: "none",
+          onComplete: () => p.classList.remove("is-active"),
+          onReverseComplete: () => p.classList.add("is-active"),
+        },
+        "+=1.3"
+      );
+    }
   });
-  // brief tail so the last exit finishes before the stage unpins
+  // brief tail so the last pillar holds before the stage unpins
   tl.to({}, { duration: 0.3 });
 } else {
   pillars.forEach((p) => p.classList.add("is-active"));
@@ -459,12 +451,16 @@ if (!reduceMotion && pillars.length) {
    layout instead (same CSS path as prefers-reduced-motion).
 ------------------------------------------------------------------- */
 if (!reduceMotion && !isMobile) {
+  const workStageEl = document.querySelector(".work__stage");
+  const workInnerEl = document.querySelector(".work__inner");
+
   const workTl = gsap.timeline({
     scrollTrigger: {
       trigger: ".work",
       start: "top top",
       end: "bottom bottom",
       scrub: 0.5,
+      invalidateOnRefresh: true,
     },
   });
   workTl.fromTo(
@@ -485,18 +481,49 @@ if (!reduceMotion && !isMobile) {
     );
     lastCardEnd = Math.max(lastCardEnd, start + duration);
   });
-  // hold with everything landed while the walk finishes
-  workTl.to({}, { duration: 0.5 });
+
+  // The heading + 2-row card grid can be taller than one viewport at
+  // common desktop window heights (the stage stays pinned and
+  // overflow:hidden, centered via flex). Rather than clipping
+  // whatever spills past the bottom edge, pan the whole stack up
+  // just enough to bring it fully into view as the scrub continues,
+  // ending with a little clearance above the stage's bottom edge. A
+  // no-op (0) when everything already fits. The stage's top padding
+  // (nav clearance) offsets the flex-centered rest position, so it
+  // has to factor into how far "flush with the bottom" actually is -
+  // clientHeight/offsetHeight alone assume symmetric padding.
+  const bottomClearance = 24;
+  const panDuration = 0.5;
+  workTl.to(
+    workInnerEl,
+    {
+      y: () => {
+        const stageStyle = getComputedStyle(workStageEl);
+        const padTop = parseFloat(stageStyle.paddingTop) || 0;
+        const padBottom = parseFloat(stageStyle.paddingBottom) || 0;
+        const overshoot =
+          (workStageEl.clientHeight - workInnerEl.offsetHeight + (padBottom - padTop)) / 2;
+        return Math.min(0, overshoot - bottomClearance);
+      },
+      duration: panDuration,
+      ease: "none",
+    },
+    lastCardEnd
+  );
+  // small idle cushion so the CTA below can land with room to spare
+  // before the section releases, same as the original hold buffer
+  workTl.to({}, { duration: 0.2 });
 
   // "View my work" jumps past the scrub-in, landing just after the
-  // last card has fully revealed (a beat into the hold), not at the
-  // section's bare top where nothing is visible yet.
+  // last card has fully revealed and the stack has finished panning
+  // into view, not at the section's bare top where nothing is
+  // visible yet (or mid-pan with the last card half-clipped).
   const heroCta = document.querySelector(".hero__cta");
   if (heroCta) {
     heroCta.addEventListener("click", (e) => {
       e.preventDefault();
       const st = workTl.scrollTrigger;
-      const landAt = lastCardEnd + 0.15;
+      const landAt = lastCardEnd + panDuration + 0.05;
       const target = st.start + (landAt / workTl.duration()) * (st.end - st.start);
       window.lenis.scrollTo(target, { offset: 0 });
     });

@@ -88,11 +88,9 @@ a {
 }
 
 .loader__mark {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.6rem;
-  letter-spacing: -0.01em;
-  color: var(--cream);
+  display: block;
+  width: 64px;
+  height: 64px;
 }
 
 .loader__bar {
@@ -188,16 +186,19 @@ a {
 }
 
 .nav__mark {
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.35rem;
-  letter-spacing: -0.01em;
-  text-decoration: none;
-  color: var(--cream);
+  display: block;
+  line-height: 0;
+  transition: opacity 0.3s;
+}
+
+.nav__mark img {
+  display: block;
+  width: 36px;
+  height: 36px;
 }
 
 .nav__mark:hover {
-  color: var(--ember);
+  opacity: 0.8;
 }
 
 .nav__cta {

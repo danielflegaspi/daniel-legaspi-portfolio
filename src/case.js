@@ -2,11 +2,15 @@ import "@fontsource-variable/mona-sans/wdth.css";
 import "@fontsource/jetbrains-mono/400.css";
 import "./style.css";
 
+import { inject } from "@vercel/analytics";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
 
 gsap.registerPlugin(ScrollTrigger);
+
+// Initialize Vercel Web Analytics
+inject();
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
